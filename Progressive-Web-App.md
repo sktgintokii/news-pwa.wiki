@@ -34,10 +34,45 @@ Mobile apps are
 
 2. **Fast**
 
-    It should load the content within 3 seconds. Users tend to abandoned an app if it takes more than 3 seconds.
+    It should load the content within 3 seconds. [Users tend to abandoned an app if it takes more than 3 seconds](https://developers.google.com/web/fundamentals/performance/why-performance-matters/).
 
 3. **Engaging**
 
     It should installable and live in user's home screen, without the need of an app store.
     It offers full screen user experience as like a native mobile app.
 
+## How to achieve the goals?
+1. **Service Worker**
+
+    Service worker is a [web API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API) which acts as a proxy server between the web apps, browser and the network.
+
+    It is able to create cache, intercept network requests and extend navigation events.
+ 
+2. **Manifest**
+
+    The [web app manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest) is a simple JSON file that tells the browser about your web application and how it should behave when 'installed' on the users mobile device or desktop.
+
+    ```js
+    // Example manifest.json
+    {
+      "short_name": "Maps",
+      "name": "Google Maps",
+      "icons": [
+        {
+          "src": "/images/icons-192.png",
+          "type": "image/png",
+          "sizes": "192x192"
+        },
+        {
+          "src": "/images/icons-512.png",
+          "type": "image/png",
+          "sizes": "512x512"
+        }
+      ],
+      "start_url": "/maps/?source=pwa",
+      "background_color": "#3367D6",
+      "display": "standalone",
+      "scope": "/maps/",
+      "theme_color": "#3367D6"
+    }
+    ```
