@@ -27,7 +27,7 @@ Mobile apps are
 1. launchable in the application dock
 2. with more engaging features, such as push notification
 
-### Goals for PWA
+## Goals for PWA
 1. **Reliable**
 
     A PWA should load instantly after it is launched, regardless of the network state.
